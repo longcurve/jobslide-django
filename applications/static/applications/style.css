@@ -25,7 +25,7 @@
     border-radius: 2px;
 }
 
- form  {
+ form label {
     margin: 5px;
     padding: 5px;
     border: groove 3px;
