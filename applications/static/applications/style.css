@@ -4,7 +4,7 @@
       }
 
 .site_title {
-        color: cyan;
+        color: rgb(197, 235, 235);
         text-style: italic;
         text-shadow: 3px 3px blue;
 }
@@ -25,9 +25,11 @@
     border-radius: 2px;
 }
 
- form label {
+form {
+    background-color: #f2f2f2
+}
+ form p label {
     margin: 5px;
     padding: 5px;
-    border: groove 3px;
-    font-size: 16pt;
+    font-size: 0.5rem;
  }
