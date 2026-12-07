@@ -2,21 +2,6 @@
     {% block title %}
     <title>JobReacher - Add New Application</title>
     {% endblock %}
-    <style>
-        form {
-            background-color: #f2f2f2;
-        }
-        form label {
-            font-size: 1.5rem;
-        }
-        .form-control {
-            width: 10em;
-            padding: 10px;
-            margin-bottom: 15px;
-            border: 1px solid #6aafe7;
-            border-radius: 2px;
-        }
-    </style>
 </head>
 <body>
     {% block content%}
@@ -35,7 +20,7 @@
         <input type="submit" value="Submit">
     </form>
     {% else %}
-    <p>Sorry, you must be authenticated to access this content</p>
+    <p>Sorry, you must login to access this content</p>
     {% endif %}
     {% endblock %}
 </body>
