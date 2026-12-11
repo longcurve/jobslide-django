@@ -4,13 +4,15 @@
       }
 
 .header {
-    background-color:aliceblue;
-    border: 1px inset #6aafe7;
+    background-color:rgb(181, 221, 243);
+    border: 2px inset #8eb8dc;
+    margin: 5px auto;
 }
 .site_title {
+    margin: 0px auto;
         width: 100%;
         height: 200px;
-        color: rgb(197, 235, 235);
+        color: rgb(170, 202, 202);
         text-style: italic;
         text-shadow: 3px 3px blue;
 }
@@ -18,14 +20,14 @@
 .form-control {
     width: 25%;
     padding: 10px;
-    margin-bottom: 15px;
-    border: 1px solid #6aafe7;
-    border-radius: 2px;
+    margin-bottom: 10px;
+    border: 1px solid #bbd2e5;
+    border-radius: 4px;
 }
 
 .textinput {
     width: 25%;
-    padding: 10px;
+    padding: 5px;
     margin-bottom: 15px;
     border: 1px solid #82a8e0;
     border-radius: 2px;
@@ -38,4 +40,14 @@ form {
     margin: 5px;
     padding: 5px;
     font-size: 1.5rem;
+ }
+
+ .app_label_brief {
+    margin: 0px auto;
+    padding: 5px;
+    font-weight: bold;
+ }
+
+ .app_label_detail {
+
  }
