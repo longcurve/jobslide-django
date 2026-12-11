@@ -5,20 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>JobReacher</title>
-    <!-- <link rel="stylesheet" href="./style.css"> -->
-    <link rel="icon" href="./favicon.ico" type="image/x-icon">
-    <style>
-      .welcome {
-        max-width: 800px;
-        text-align:center;
-      }
-
-      .site_title {
-        color: cyan;
-        text-style: italic;
-        text-shadow: 3px 3px blue;
-      }
-    </style>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'applications/style.css' %}">
+    <link rel="icon" href="{% static 'favicon.ico' %}" type="image/x-icon">
     {% endblock %}
   </head>
   <body>
