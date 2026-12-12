@@ -39,4 +39,17 @@ form {
     margin: 5px;
     padding: 5px;
     font-size: 1.5rem;
+<<<<<<< HEAD
+=======
+ }
+
+ .app_label_brief {
+    margin: 0px auto;
+    padding: 5px;
+    font-weight: bold;
+ }
+
+ .app_label_detail {
+
+>>>>>>> restructuring
  }

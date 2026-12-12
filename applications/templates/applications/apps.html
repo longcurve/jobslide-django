@@ -6,10 +6,19 @@
  <a href="/newapp"><button>Add Application</button></a><br><br>
  <h2>All submitted applications</h2>
  {% if applications %}
+<<<<<<< HEAD
  <form method="post">
     {% csrf_token %}
     {% for form in formset.empty_forms %}
     {{ form.as_p }}
+=======
+ {% for app in applications %}
+        <span class="app_label_brief">Position:</span> <span class="app_detail_brief">{{ app.position }}</span> 
+        <span class="app_label_brief">Company:</span> <span class="app_detail_brief">{{ app.company_name }}</span>
+        <span class="app_label_brief">Status: </span> <span class="app_detail_brief">{{ app.get_status_display }}
+        <a href="{% url 'applications:edit_post' app.id %}"><button>Edit</button></a>
+        <a href="{% url 'applications:delete_post' app.id %}"><button>Delete</button></a><br><br>
+>>>>>>> restructuring
     {% endfor %}
  {% for form in formset.initial_forms %}
     {{ form.as_p }}

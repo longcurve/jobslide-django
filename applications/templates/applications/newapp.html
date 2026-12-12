@@ -1,4 +1,5 @@
 {% extends "applications/base.html" %}
+<<<<<<< HEAD
     {% block title %}
     <title>JobReacher - Add New Application</title>
     {% endblock %}
@@ -13,15 +14,23 @@
         {% endfor %}
     </ul>
 {% endif %}
+=======
+{% block content %}
+>>>>>>> restructuring
     <h2>Add New Application</h2>
     <form action="" method="post">
         {% csrf_token %}
         {{ form.as_p }}
         <input type="submit" value="Submit">
     </form>
+<<<<<<< HEAD
     {% else %}
     <p>Sorry, you must login to access this content</p>
     {% endif %}
     {% endblock %}
 </body>
 </html>
+=======
+
+{% endblock %}
+>>>>>>> restructuring
