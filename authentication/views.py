@@ -17,17 +17,17 @@ def login_page(request):
         if not User.objects.filter(username=username).exists():
             # Display an error message if the username does not exist
             messages.error(request, 'Invalid Username')
-            return redirect('/login')
+            return redirect('applications:login')
         
         user = authenticate(username=username, password=password)
         
         if user is None:
             # Display an error message if authentication fails (invalid password)
             messages.error(request, "Invalid Password")
-            return redirect('/login')
+            return redirect('applications:login')
         else:
             login(request, user)
-            return redirect('/apps')
+    return redirect('applications:apps')
     
     return render(request, 'applications/login.html')
 
@@ -45,7 +45,7 @@ def register_page(request):
         if user.exists():
             # Display an information message if the username is taken
             messages.info(request, "Username already taken!")
-            return redirect('register')
+            return redirect('applications:register')
         
         # Create a new User object with the provided information
         user = User.objects.create_user(
@@ -61,7 +61,7 @@ def register_page(request):
         
         # Display an information message indicating successful account creation
         messages.info(request, "Account created Successfully!")
-        return redirect('/register')
+        return redirect('applications:register_page')
     
     return render(request, 'applications/register.html')
 
@@ -69,4 +69,4 @@ def logout_page(request):
     # Log out the user and redirect to the login page
     from django.contrib.auth import logout
     logout(request)
-    return redirect('/login')
+    return redirect('applications:login')
