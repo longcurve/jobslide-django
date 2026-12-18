@@ -43,7 +43,7 @@ class Apps(LoginRequiredMixin,ListView):
                     application.user = request.user  # Set the user for each application
                     application.save()  # Save the application to the database
             # Yay it worked and saved, redirect somewhere
-            return HttpResponseRedirect("/apps")  # Redirect to the applications page after successful submission
+            return HttpResponseRedirect('applications')  # Redirect to the applications page after successful submission
         
         # If the formset is invalid, re-render the template to show errors
         return self.render_to_response(context)

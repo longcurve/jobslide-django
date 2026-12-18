@@ -27,7 +27,7 @@ def login_page(request):
             return redirect('applications:login')
         else:
             login(request, user)
-    return redirect('applications:apps')
+    return redirect('applications:applications')
     
     return render(request, 'applications/login.html')
 
