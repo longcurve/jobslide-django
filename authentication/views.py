@@ -8,6 +8,10 @@ from .models import *
 def home(request):
     return render(request, 'applications/index.html')
 
+# Login to the site using username and password. If the username does not exist, display an error message. 
+# If the password is incorrect, display an error message. If the login is successful, redirect to the applications
+# page. 
+
 def login_page(request):
     if request.method == "POST":
         username = request.POST.get('username')
