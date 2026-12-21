@@ -18,7 +18,7 @@
     <title>JobReacher</title>
         {% if not user.is_authenticated %}
     <p class="welcome">Welcome to JobReacher</p>
-      Please <a href="{% url 'login_page' %}"><button>Login</button></a> or <a href="{% url 'register_page' %}"><button>Register</button></a>
+      Please <a href="{% url 'login' %}"><button>Login</button></a> or <a href="{% url 'register' %}"><button>Register</button></a>
       {% else %}
       <p>Welcome to JobReacher</p>
       {% endif %}
